@@ -3,6 +3,7 @@
 Open CC BY 4.0 dataset and offline Excel quote-comparison workbook covering **46 commercial materials testing and analytical laboratories** across the United States (24), Europe (19), and Canada (3), compiled from published provider pages by [Labweave](https://labweave.co/labs/commercial/materials-testing?utm_source=github&utm_medium=dataset&utm_campaign=materials_q1_2027).
 
 - **Download the offline Excel workbook:** [`materials-quote-comparison.xlsx`](https://github.com/founden-bot/materials-analysis-labs/raw/refs/heads/main/materials-quote-comparison.xlsx) (no macros, no account, no upload)
+- **Citable Zenodo archive (DOI):** [10.5281/zenodo.25740388](https://doi.org/10.5281/zenodo.25740388)
 - **Open CSV tables:** [`materials-testing-labs.csv`](materials-testing-labs.csv) (46 labs) and [`materials-modalities.csv`](materials-modalities.csv) (11 modalities)
 - **Request free multi-lab quotes:** [labweave.co/labs/commercial/materials-testing](https://labweave.co/labs/commercial/materials-testing?utm_source=github&utm_medium=dataset&utm_campaign=materials_q1_2027)
 
