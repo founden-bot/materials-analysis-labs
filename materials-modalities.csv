@@ -1,0 +1,12 @@
+slug,modality,labs_total,us_labs,europe_labs,glp_gmp_iso_labs,published_price_labs,stated_turnaround_labs,labweave_url
+electron-microscopy-services,"Electron Microscopy (SEM, TEM, Cryo-EM)",9,6,3,7,5,2,https://labweave.co/labs/commercial/materials-testing/electron-microscopy-services
+elemental-analysis-labs,"Elemental Analysis (ICP-MS, ICP-OES, CHN)",15,9,6,9,7,6,https://labweave.co/labs/commercial/materials-testing/elemental-analysis-labs
+extractables-leachables-testing,Extractables & Leachables (E&L),11,7,4,6,2,1,https://labweave.co/labs/commercial/materials-testing/extractables-leachables-testing
+failure-analysis-labs,Failure Analysis,12,6,6,9,4,2,https://labweave.co/labs/commercial/materials-testing/failure-analysis-labs
+metallurgical-testing-labs,Metallurgical & Mechanical Testing,11,5,6,9,5,2,https://labweave.co/labs/commercial/materials-testing/metallurgical-testing-labs
+nmr-testing-labs,NMR & Small-Molecule Mass Spec,12,9,3,8,3,3,https://labweave.co/labs/commercial/materials-testing/nmr-testing-labs
+polymer-testing-labs,Polymer Testing & Characterization,8,6,2,6,2,0,https://labweave.co/labs/commercial/materials-testing/polymer-testing-labs
+stable-isotope-analysis,Stable Isotope Analysis,7,1,4,3,0,2,https://labweave.co/labs/commercial/materials-testing/stable-isotope-analysis
+surface-analysis-xps,"Surface Analysis (XPS, Auger, SIMS)",7,4,3,6,2,2,https://labweave.co/labs/commercial/materials-testing/surface-analysis-xps
+thermal-analysis-labs,"Thermal Analysis (DSC, TGA, DMA)",9,5,3,6,2,2,https://labweave.co/labs/commercial/materials-testing/thermal-analysis-labs
+xrd-analysis-labs,X-Ray Diffraction (XRD),10,9,1,4,2,3,https://labweave.co/labs/commercial/materials-testing/xrd-analysis-labs
